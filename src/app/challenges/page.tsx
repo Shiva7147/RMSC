@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Trophy, HelpCircle, Camera, Shirt, Clock } from "lucide-react";
+import { Trophy, HelpCircle, Camera, Shirt, Clock, Star } from "lucide-react";
 import Image from "next/image";
 
 export default function ChallengesPage() {
